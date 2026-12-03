@@ -17,6 +17,15 @@ const remaining = computed(() => {
   }
 })
 
+// 个位数补零：01、02 这种两位格式
+const pad = (n) => String(n).padStart(2, '0')
+const display = computed(() => ({
+  days: pad(remaining.value.days),
+  hours: pad(remaining.value.hours),
+  minutes: pad(remaining.value.minutes),
+  seconds: pad(remaining.value.seconds),
+}))
+
 // 西雅图雨丝（左半边）与首尔樱花花瓣（右半边）
 const rainDrops = ref([])
 const petals = ref([])
@@ -26,12 +35,12 @@ onMounted(() => {
     now.value = Date.now()
   }, 1000)
 
-  rainDrops.value = Array.from({ length: 26 }, () => ({
+  rainDrops.value = Array.from({ length: 32 }, () => ({
     left: Math.random() * 50,
     delay: -(Math.random() * 2.5),
     duration: 0.7 + Math.random() * 0.7,
-    height: 12 + Math.random() * 14,
-    opacity: 0.25 + Math.random() * 0.3,
+    height: 14 + Math.random() * 16,
+    opacity: 0.4 + Math.random() * 0.3,
   }))
 
   petals.value = Array.from({ length: 18 }, () => ({
@@ -98,21 +107,21 @@ onUnmounted(() => {
 
       <div class="mt-10 w-full max-w-sm rounded-3xl bg-white/55 px-6 py-6 backdrop-blur-sm">
         <p class="text-sm text-ink-soft">{{ $t('home.countdown') }}</p>
-        <div class="mt-4 flex items-end justify-center gap-3">
-          <div class="flex flex-col items-center">
-            <span class="text-3xl font-semibold tabular-nums">{{ remaining.days }}</span>
+        <div class="mt-4 flex items-stretch justify-center gap-2">
+          <div class="flex min-w-[64px] flex-col items-center rounded-2xl border border-rose-soft/40 bg-white/60 px-3 py-3">
+            <span class="text-2xl font-semibold tabular-nums">{{ display.days }}</span>
             <span class="mt-1 text-xs text-ink-soft">{{ $t('home.days') }}</span>
           </div>
-          <div class="flex flex-col items-center">
-            <span class="text-3xl font-semibold tabular-nums">{{ remaining.hours }}</span>
+          <div class="flex min-w-[64px] flex-col items-center rounded-2xl border border-rose-soft/40 bg-white/60 px-3 py-3">
+            <span class="text-2xl font-semibold tabular-nums">{{ display.hours }}</span>
             <span class="mt-1 text-xs text-ink-soft">{{ $t('home.hours') }}</span>
           </div>
-          <div class="flex flex-col items-center">
-            <span class="text-3xl font-semibold tabular-nums">{{ remaining.minutes }}</span>
+          <div class="flex min-w-[64px] flex-col items-center rounded-2xl border border-rose-soft/40 bg-white/60 px-3 py-3">
+            <span class="text-2xl font-semibold tabular-nums">{{ display.minutes }}</span>
             <span class="mt-1 text-xs text-ink-soft">{{ $t('home.minutes') }}</span>
           </div>
-          <div class="flex flex-col items-center">
-            <span class="text-3xl font-semibold tabular-nums">{{ remaining.seconds }}</span>
+          <div class="flex min-w-[64px] flex-col items-center rounded-2xl border border-rose-soft/40 bg-white/60 px-3 py-3">
+            <span class="text-2xl font-semibold tabular-nums">{{ display.seconds }}</span>
             <span class="mt-1 text-xs text-ink-soft">{{ $t('home.seconds') }}</span>
           </div>
         </div>
