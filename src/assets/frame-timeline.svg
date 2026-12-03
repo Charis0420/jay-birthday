@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 手绘双线方框 -->
+  <rect x="18" y="18" width="164" height="164" rx="12" fill="none" stroke="#6b5f5a" stroke-width="3" transform="rotate(-0.6 100 100)" />
+  <rect x="22" y="21" width="158" height="158" rx="10" fill="none" stroke="#6b5f5a" stroke-width="1.4" opacity="0.45" transform="rotate(0.8 100 100)" />
+
+  <!-- 右上蝴蝶结：扁平卡通描边 -->
+  <g stroke="#3a3330" stroke-width="2.4" stroke-linejoin="round" fill="#f3c6cf">
+    <path d="M150 26 Q139 14 133 21 Q129 29 137 34 Q145 34 150 26 Z" />
+    <path d="M150 26 Q161 14 167 21 Q171 29 163 34 Q155 34 150 26 Z" />
+    <circle cx="150" cy="26" r="5" />
+  </g>
+
+  <!-- 右上爱心 -->
+  <path d="M170 44 c-3-4-9-1-9 3 c0 4 5 7 9 10 c4-3 9-6 9-10 c0-4-6-7-9-3z" fill="none" stroke="#3a3330" stroke-width="2" />
+
+  <!-- 左侧小爱心 -->
+  <path d="M40 118 c-2-3-7-1-7 2 c0 3 4 5 7 8 c3-3 7-5 7-8 c0-3-5-5-7-2z" fill="none" stroke="#3a3330" stroke-width="1.8" />
+
+  <!-- 闪光 -->
+  <g stroke="#3a3330" stroke-width="2" stroke-linecap="round">
+    <line x1="30" y1="68" x2="30" y2="78" />
+    <line x1="25" y1="73" x2="35" y2="73" />
+  </g>
+</svg>

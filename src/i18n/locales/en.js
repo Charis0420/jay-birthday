@@ -20,11 +20,11 @@ export default {
     title: 'LIFE GRAPH',
     subtitle: 'Key milestones along the way',
     nodes: [
-      { date: '2002', title: 'The Beginning', desc: 'To be filled: where it all started.' },
-      { date: 'Seattle', title: 'Growing Up', desc: 'To be filled: the days growing up in Seattle.' },
-      { date: 'Trainee Days', title: 'Quiet Practice', desc: 'To be filled: hours of practice with guitar by his side.' },
-      { date: 'Debut', title: 'On Stage', desc: 'To be filled: the first time shining on stage.' },
-      { date: '2027', title: 'Here With Us', desc: 'To be filled: today, loved by so many.' },
+      { date: '2002', title: 'Born', desc: 'A little bored at first.' },
+      { date: 'Age 10', title: 'Arrived in Korea', desc: 'Learning Korean was hard.' },
+      { date: 'Age 15', title: 'Trainee Days', desc: 'Made many friends and began training.' },
+      { date: '2020', title: 'Debut on I-LAND', desc: 'Joined I-LAND and debuted successfully.' },
+      { date: '2026', title: 'Award Winner', desc: 'Seen and loved by more people.' },
     ],
   },
   racing: {
