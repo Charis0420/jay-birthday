@@ -21,7 +21,7 @@ export default {
     subtitle: 'Key milestones along the way',
     nodes: [
       { date: '2002', title: 'Born', desc: 'A little bored at first.' },
-      { date: 'Age 10', title: 'Arrived in Korea', desc: 'Learning Korean was hard.' },
+      { date: 'Age 10', title: 'Arrived in Korea', desc: 'Everything felt new again.' },
       { date: 'Age 15', title: 'Trainee Days', desc: 'Made many friends and began training.' },
       { date: '2020', title: 'Debut on I-LAND', desc: 'Joined I-LAND and debuted successfully.' },
       { date: '2026', title: 'Award Winner', desc: 'Seen and loved by more people.' },

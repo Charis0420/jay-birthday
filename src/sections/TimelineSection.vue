@@ -1,13 +1,15 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import catUrl from '../assets/cat-corner.webp?url'
 
 const { tm } = useI18n()
 const nodes = tm('timeline.nodes')
 
 // 左右排布：最后一个「拿到大赏」放右边
 const side = ['left', 'right', 'left', 'right', 'right']
+
+// 卡片内照片位置：第 3 张（左）照片在文字右边，其余照片在左
+const mediaFirst = [true, true, false, true, true]
 
 // 中线折线坐标（viewBox 100×100）
 const ZX = [46, 54, 45, 55, 47]
@@ -93,8 +95,11 @@ const mediaList = computed(() =>
 
         <template v-if="side[index] === 'left'">
           <div class="w-1/2 pr-8">
-            <article class="tl-card">
-              <div class="flex items-start gap-3">
+            <article class="tl-card tl-card--left">
+              <div
+                class="flex items-start gap-3"
+                :class="mediaFirst[index] ? '' : 'flex-row-reverse'"
+              >
                 <div class="tl-card-media">
                   <video
                     v-if="mediaList[index].type === 'video'"
@@ -113,13 +118,15 @@ const mediaList = computed(() =>
                   />
                   <div v-else class="tl-empty-text">待补照片</div>
                 </div>
-                <div class="min-w-0 flex-1 text-right">
+                <div
+                  class="min-w-0 flex-1"
+                  :class="mediaFirst[index] ? 'text-right' : 'text-left'"
+                >
                   <p class="text-xs tracking-wide text-rose-soft">{{ node.date }}</p>
                   <h3 class="mt-0.5 font-hand text-lg font-semibold leading-tight">{{ node.title }}</h3>
                   <p class="mt-1 text-[13px] leading-relaxed text-ink-soft">{{ node.desc }}</p>
                 </div>
               </div>
-              <img class="cat-sticker" :src="catUrl" alt="" />
             </article>
           </div>
           <div class="w-1/2"></div>
@@ -128,7 +135,7 @@ const mediaList = computed(() =>
         <template v-else>
           <div class="w-1/2 order-1"></div>
           <div class="w-1/2 order-2 pl-8">
-            <article class="tl-card">
+            <article class="tl-card tl-card--right">
               <div class="flex items-start gap-3">
                 <div class="tl-card-media">
                   <video
@@ -154,7 +161,6 @@ const mediaList = computed(() =>
                   <p class="mt-1 text-[13px] leading-relaxed text-ink-soft">{{ node.desc }}</p>
                 </div>
               </div>
-              <img class="cat-sticker" :src="catUrl" alt="" />
             </article>
           </div>
         </template>

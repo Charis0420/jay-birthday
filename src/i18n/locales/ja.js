@@ -21,7 +21,7 @@ export default {
     subtitle: '人生の大切な成長の節目',
     nodes: [
       { date: '2002', title: '誕生', desc: '最初は少し退屈でした。' },
-      { date: '10歳', title: '韓国へ', desc: '韓国語の勉強は大変でした。' },
+      { date: '10歳', title: '韓国へ', desc: 'またすべてが新しいことでした。' },
       { date: '15歳', title: '練習生時代', desc: '友達も増え、練習生になりました。' },
       { date: '2020', title: 'I-LAND デビュー', desc: 'I-LAND に参加し、デビューを果たしました。' },
       { date: '2026', title: '大賞受賞', desc: 'もっと多くの人に見つけてもらえました。' },

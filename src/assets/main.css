@@ -60,6 +60,7 @@ body {
 /* 手写字体：在线手写体优先，回落楷体/英文手写体 */
 .font-hand {
   font-family:
+    'ZCOOL KuaiLe',
     'Long Cang',
     'Ma Shan Zheng',
     'Segoe Script',
@@ -70,24 +71,38 @@ body {
     cursive;
 }
 
-/* 时间轴：粉色星星渐变手绘背景 */
+/* 时间轴：星星手绘背景，米白基底 */
 .timeline-bg {
-  background: url('../assets/timeline-bg.webp') center / cover no-repeat;
+  background-color: var(--color-cream);
+  background-image: url('../assets/timeline-bg.webp');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
-/* 简单白色圆角卡片 */
+/* 铅笔手绘歪框卡片 */
 .tl-card {
   position: relative;
-  background: rgba(255, 255, 255, 0.86);
-  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid #9c8a83;
+  border-radius: 16px 19px 15px 18px / 18px 15px 19px 16px;
   padding: 14px;
-  box-shadow: 0 6px 18px rgba(232, 183, 183, 0.18);
+  box-shadow: 0 5px 14px rgba(156, 138, 131, 0.12);
+}
+
+.tl-card--left {
+  transform: rotate(-1.4deg);
+}
+
+.tl-card--right {
+  transform: rotate(1.4deg);
 }
 
 .tl-card-media {
   width: 64px;
   height: 64px;
-  border-radius: 10px;
+  border: 1.5px solid #9c8a83;
+  border-radius: 10px 12px 10px 11px / 11px 10px 12px 10px;
   overflow: hidden;
   flex-shrink: 0;
   background: #fff;
@@ -99,16 +114,6 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-/* 礼帽小猫：嵌在卡片左下角外边沿 */
-.cat-sticker {
-  position: absolute;
-  left: 10px;
-  bottom: -12px;
-  width: 26%;
-  z-index: 2;
-  pointer-events: none;
 }
 
 .tl-media {

@@ -21,7 +21,7 @@ export default {
     subtitle: '人生关键成长节点',
     nodes: [
       { date: '2002', title: '出生啦', desc: '好无聊呀' },
-      { date: '10 岁', title: '刚来韩国', desc: '学韩语好难' },
+      { date: '10 岁', title: '刚来韩国', desc: '一切又是新事物' },
       { date: '15 岁', title: '练习生时期', desc: '慢慢交到很多朋友，开始当练习生了' },
       { date: '2020', title: 'I-LAND 出道', desc: '参加 I-LAND，成功出道啦' },
       { date: '2026', title: '拿到大赏', desc: '被更多人看见与爱着' },

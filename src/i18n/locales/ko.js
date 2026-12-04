@@ -21,7 +21,7 @@ export default {
     subtitle: '인생의 주요 성장 노드',
     nodes: [
       { date: '2002', title: '태어나다', desc: '처음엔 조금 심심했어요.' },
-      { date: '10세', title: '한국에 오다', desc: '한국어를 배우기 힘들었어요.' },
+      { date: '10세', title: '한국에 오다', desc: '또 모든 게 새로운 일이었어요.' },
       { date: '15세', title: '연습생 시절', desc: '친구도 많이 사귀고 연습생이 되었어요.' },
       { date: '2020', title: 'I-LAND 데뷔', desc: 'I-LAND에 참가해 성공적으로 데뷔했어요.' },
       { date: '2026', title: '대상 수상', desc: '더 많은 사람에게 사랑받고 있어요.' },
