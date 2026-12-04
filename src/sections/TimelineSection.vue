@@ -94,7 +94,7 @@ const mediaList = computed(() =>
         ></span>
 
         <template v-if="side[index] === 'left'">
-          <div class="w-1/2 pr-8">
+          <div class="w-full md:w-1/2 md:pr-8">
             <article class="tl-card tl-card--left">
               <div
                 class="flex items-start gap-3"
@@ -133,8 +133,8 @@ const mediaList = computed(() =>
         </template>
 
         <template v-else>
-          <div class="w-1/2 order-1"></div>
-          <div class="w-1/2 order-2 pl-8">
+          <div class="hidden md:block md:w-1/2 order-1"></div>
+          <div class="w-full md:w-1/2 md:order-2 md:pl-8">
             <article class="tl-card tl-card--right">
               <div class="flex items-start gap-3">
                 <div class="tl-card-media">
